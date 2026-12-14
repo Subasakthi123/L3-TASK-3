@@ -1,0 +1,7 @@
+Order_ID,Product,Category,Quantity,Price,Revenue
+101,Laptop,Electronics,2,50000,100000
+102,Mouse,Accessories,5,500,2500
+103,Keyboard,Accessories,3,1200,3600
+104,Laptop,Electronics,1,50000,50000
+105,Monitor,Electronics,2,15000,30000
+106,Mouse,Accessories,4,500,2000
